@@ -29,4 +29,4 @@ Aplicación de escritorio para gestionar seguros, con operaciones CRUD (crear, c
 - [Video](Video): desarrollo y demostración de la aplicación.
 
 ## Repositorio
-[Ver código fuente](https://github.com/CAMBIAR_USUARIO/CAMBIAR_REPOSITORIO)
+[Ver código fuente](https://github.com/Edwin3745/gestion-seguros.git)
